@@ -38,5 +38,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: AI-Count-Anything-APK
+          name: rajni-Count-Anything-APK
           path: app/build/outputs/apk/debug/app-debug.apk
