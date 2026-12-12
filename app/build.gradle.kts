@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.aicountanything"
+    namespace = "com.rajnicountanything"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.aicountanything"
+        applicationId = "com.rajnicountanything"
         minSdk = 23
         targetSdk = 35
         versionCode = 1
