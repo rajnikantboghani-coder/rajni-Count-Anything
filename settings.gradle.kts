@@ -15,5 +15,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "AICountAnything"
+rootProject.name = "rajniCountAnything"
 include(":app")
